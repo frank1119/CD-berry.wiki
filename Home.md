@@ -1,0 +1,13 @@
+# Welcome to the CD-berry set up guide
+
+## Steps
+1. Hardware set up
+2. Raspbian install
+3. Connect to computer
+4. Prepare SD card
+5. Install software
+6. Modify and compile module
+7. Install CD-berry services
+8. Tweak OS
+
+All these steps are documented separately
