@@ -1,1 +1,1 @@
-Home of this Wiki: [Home](https://github.com/frank1119/CD-berry/wiki)
+Go [Home](https://github.com/frank1119/CD-berry/wiki)
