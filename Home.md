@@ -3,7 +3,7 @@
 ## Steps
 1. Hardware set up [->](https://github.com/frank1119/CD-berry/wiki/1.-Hardware-set-up)
 2. Raspbian install [->](https://github.com/frank1119/CD-berry/wiki/2.-Raspbian-install)
-3. Connect to your computer
+3. Connect to your computer [->](https://github.com/frank1119/CD-berry/wiki/3.-Connect-to-your-computer)
 4. Prepare SD card
 5. Install software
 6. Modify and compile module
